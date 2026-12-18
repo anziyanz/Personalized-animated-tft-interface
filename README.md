@@ -1,4 +1,4 @@
-# Dear Paathuu
+#personalized-animated-tft-interface
 
 A personalised animated display built using Arduino Uno and an ILI9341 TFT display.
 
